@@ -1,62 +1,203 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>egaci.tech</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 640px;
-      margin: 4rem auto;
-      padding: 0 1.25rem;
-      line-height: 1.6;
-    }
-    h1 { margin-bottom: 0.25rem; }
-    p.sub { opacity: 0.75; margin-top: 0; }
-    ul { list-style: none; padding: 0; margin-top: 2rem; display: grid; gap: 0.75rem; }
-    a.card {
-      display: block;
-      padding: 1rem 1.25rem;
-      border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
-      border-radius: 10px;
-      text-decoration: none;
-      color: inherit;
-    }
-    a.card:hover { border-color: color-mix(in srgb, currentColor 45%, transparent); }
-    .title { font-weight: 600; display: block; }
-    .desc { font-size: 0.9rem; opacity: 0.75; }
-  </style>
+  <title>EGACI — Industrial AI &amp; Reliability Engineering</title>
+  <meta name="description" content="EGACI engineering platform showcasing standalone Industrial AI, Reliability Maintenance Intelligence, CMMS PWA, and multilingual shop-floor systems." />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script>
+    try {
+      var t = localStorage.getItem('egaci-portal-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem('egaci-portal-lang');
+      if (l === 'en' || l === 'ar' || l === 'de') {
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
-  <h1>egaci.tech</h1>
-  <p class="sub">EGACI Projects</p>
-  <ul>
-    <li>
-      <a class="card" href="/industrial-glossary/">
-        <span class="title">Industrial Glossary (Wörterbuch)</span>
-        <span class="desc">egaci.tech/industrial-glossary</span>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="EGACI Home">
+        <img class="brand-mark" src="./icons/favicon.svg" alt="EGACI Logo" width="40" height="40" />
+        <div class="brand-text">
+          <span class="brand-title">EGACI</span>
+          <span class="brand-domain" dir="ltr">egaci.tech</span>
+        </div>
       </a>
-    </li>
-    <li>
-      <a class="card" href="/reliability-intelligence/">
-        <span class="title">Reliability Intelligence (RMI)</span>
-        <span class="desc">egaci.tech/reliability-intelligence</span>
-      </a>
-    </li>
-    <li>
-      <a class="card" href="/industrial-cmms/">
-        <span class="title">Industrial CMMS</span>
-        <span class="desc">egaci.tech/industrial-cmms</span>
-      </a>
-    </li>
-    <li>
-      <a class="card" href="/maintenance-ai-copilot/">
-        <span class="title">Maintenance AI Copilot</span>
-        <span class="desc">egaci.tech/maintenance-ai-copilot</span>
-      </a>
-    </li>
-  </ul>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#systems" data-i18n="nav.systems">Systems</a>
+        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="#roadmap" data-i18n="nav.roadmap">Evolution</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar">AR</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+        </div>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">&#9728;</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="hero.badge">Platform v1.0 &bull; Continuous Engineering Evolution</span>
+      </div>
+
+      <h1 data-i18n="hero.title">Industrial AI &amp; Reliability Engineering</h1>
+      <p class="hero-lead" data-i18n="hero.lead">
+        Designing practical, OT-safe digital systems for modern manufacturing: offline-ready CMMS platforms,
+        reliability &amp; OEE analytics, and multilingual engineering tools deployed independently under egaci.tech.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#systems" data-i18n="hero.ctaPrimary">Explore Live Systems</a>
+        <a class="btn btn-secondary" href="https://github.com/EGACI" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaSecondary">GitHub Profile</a>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-item">
+          <strong class="metric-val" id="metric-count">3</strong>
+          <span class="metric-label" data-i18n="metrics.systems">Standalone Live Systems</span>
+        </div>
+        <div class="metric-item">
+          <strong class="metric-val" dir="ltr">EN · AR · DE</strong>
+          <span class="metric-label" data-i18n="metrics.langs">Multilingual Architecture</span>
+        </div>
+        <div class="metric-item">
+          <strong class="metric-val" data-i18n="metrics.otVal">Read-Only OT</strong>
+          <span class="metric-label" data-i18n="metrics.otLabel">Safety-First AI Boundary</span>
+        </div>
+        <div class="metric-item">
+          <strong class="metric-val" dir="ltr">egaci.tech/*</strong>
+          <span class="metric-label" data-i18n="metrics.deploy">Isolated Repo Deployments</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="systems" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="systems.eyebrow">Live Engineering Systems</span>
+          <h2 data-i18n="systems.title">Featured Platforms</h2>
+          <p class="section-sub" data-i18n="systems.sub">
+            Each system runs in its own isolated repository and deploys directly to its dedicated path under egaci.tech.
+          </p>
+        </div>
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter systems">
+          <button type="button" class="filter-chip active" data-filter="all" data-i18n="filter.all">All</button>
+          <button type="button" class="filter-chip" data-filter="cmms" data-i18n="filter.cmms">CMMS &amp; PWA</button>
+          <button type="button" class="filter-chip" data-filter="reliability" data-i18n="filter.reliability">Reliability &amp; OEE</button>
+          <button type="button" class="filter-chip" data-filter="tooling" data-i18n="filter.tooling">Industrial Tooling</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="projects-grid" aria-live="polite">
+        <div class="loading-state" data-i18n="systems.loading">Loading systems...</div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="cap.eyebrow">Core Engineering Pillars</span>
+          <h2 data-i18n="cap.title">How These Systems Are Built</h2>
+        </div>
+      </div>
+
+      <div class="cap-grid">
+        <article class="cap-card">
+          <div class="cap-icon" aria-hidden="true">01</div>
+          <h3 data-i18n="cap.c1Title">Reliability &amp; OEE Analytics</h3>
+          <p data-i18n="cap.c1Desc">Turning raw downtime logs, shift alarms, and production schedules into actionable MTTR, MTBF, Pareto fault insights, and structured RCA workflows.</p>
+        </article>
+        <article class="cap-card">
+          <div class="cap-icon" aria-hidden="true">02</div>
+          <h3 data-i18n="cap.c2Title">Offline-First Industrial PWAs</h3>
+          <p data-i18n="cap.c2Desc">Installable maintenance workspaces engineered for factory-floor connectivity gaps with local persistence, JSON backups, and strict role governance.</p>
+        </article>
+        <article class="cap-card">
+          <div class="cap-icon" aria-hidden="true">03</div>
+          <h3 data-i18n="cap.c3Title">OT-Safe Industrial AI</h3>
+          <p data-i18n="cap.c3Desc">Diagnostic assistants and RAG pipelines grounded in OEM manuals with zero autonomous PLC/SCADA write access and mandatory human-in-the-loop review.</p>
+        </article>
+        <article class="cap-card">
+          <div class="cap-icon" aria-hidden="true">04</div>
+          <h3 data-i18n="cap.c4Title">Multilingual Shop-Floor UX</h3>
+          <p data-i18n="cap.c4Desc">Purpose-built interfaces supporting international maintenance teams across English, Arabic (native RTL), German, and technical terminology standards.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="road.eyebrow">Iterative Platform Roadmap</span>
+          <h2 data-i18n="road.title">Development Stages</h2>
+          <p class="section-sub" data-i18n="road.sub">This platform is designed to evolve continuously as new industrial AI systems mature.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-grid">
+        <article class="stage-card stage-current">
+          <span class="stage-tag" data-i18n="road.s1Tag">Stage 1 &bull; Live</span>
+          <h3 data-i18n="road.s1Title">Unified Modular Portal</h3>
+          <p data-i18n="road.s1Desc">Trilingual (EN / AR / DE) hub connecting standalone GitHub Pages deployments for EGACI iCMMS, Reliability Intelligence, and Industrial Glossary.</p>
+        </article>
+        <article class="stage-card">
+          <span class="stage-tag" data-i18n="road.s2Tag">Stage 2 &bull; Next</span>
+          <h3 data-i18n="road.s2Title">Technical Case Studies &amp; Visuals</h3>
+          <p data-i18n="road.s2Desc">Interactive architecture breakdowns, system screenshots, KPI benchmarks, and downloadable engineering profile documentation.</p>
+        </article>
+        <article class="stage-card">
+          <span class="stage-tag" data-i18n="road.s3Tag">Stage 3 &bull; Upcoming</span>
+          <h3 data-i18n="road.s3Title">Expanded Industrial AI Suite</h3>
+          <p data-i18n="road.s3Desc">Onboarding RAG Maintenance Copilots (n8n + Qdrant), read-only OPC UA edge prototypes, and additional automation utilities.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="brand-mark small" src="./icons/favicon.svg" alt="EGACI" width="32" height="32" />
+        <div>
+          <strong>EGACI</strong>
+          <p data-i18n="footer.tagline">Industrial AI, Reliability &amp; Smart Maintenance Systems</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/EGACI" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://egaci.tech/industrial-cmms/" target="_blank" rel="noopener noreferrer">EGACI iCMMS</a>
+        <a href="https://egaci.tech/reliability-intelligence/" target="_blank" rel="noopener noreferrer">RMI</a>
+        <a href="https://egaci.tech/industrial-glossary/" target="_blank" rel="noopener noreferrer" data-i18n="footer.glossary">Industrial Glossary</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span dir="ltr">&copy; <span id="year">2026</span> EGACI &bull; egaci.tech</span>
+      <span data-i18n="footer.note">Modular GitHub Pages Architecture</span>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
 </body>
 </html>

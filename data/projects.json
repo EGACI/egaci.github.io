@@ -1,0 +1,134 @@
+{
+  "version": "1.0",
+  "projects": [
+    {
+      "id": "egaci-icmms",
+      "slug": "industrial-cmms",
+      "url": "https://egaci.tech/industrial-cmms/",
+      "pathLabel": "egaci.tech/industrial-cmms",
+      "category": "cmms",
+      "status": "active",
+      "accent": "cyan",
+      "version": "v2.0",
+      "tags": ["PWA", "EN / AR / DE", "ISO 14224", "RBAC", "Read-Only AI"],
+      "name": {
+        "en": "EGACI iCMMS",
+        "ar": "EGACI iCMMS — نظام إدارة الصيانة الذكي",
+        "de": "EGACI iCMMS — Industrielles CMMS"
+      },
+      "subtitle": {
+        "en": "Installable Industrial CMMS & Intelligent Fault Assistant",
+        "ar": "تطبيق ويب تقدمي للصيانة الصناعية ومساعد الأعطال الذكي",
+        "de": "Installierbare Industrie-PWA für Instandhaltung & Störungsdiagnose"
+      },
+      "summary": {
+        "en": "Offline-capable maintenance operations platform combining work orders, asset hierarchy, BOM spare parts, OEM manuals, preventive schedules, stealth RBAC, and a read-only Intelligent Fault Assistant.",
+        "ar": "منصة عمليات صيانة تعمل دون إنترنت تجمع أوامر العمل، شجرة الأصول، ربط قطع الغيار (BOM)، كتالوجات المصنّعين (OEM)، الصيانة الوقائية، صلاحيات متعددة المستويات، ومساعد أعطال ذكي آمن (للقراءة فقط).",
+        "de": "Offline-fähige Instandhaltungsplattform mit Arbeitsaufträgen, Anlagenhierarchie, Stücklisten (BOM), OEM-Handbüchern, Wartungsplänen, Rollenmodell (RBAC) und schreibgeschütztem Störungsassistenten."
+      },
+      "highlights": {
+        "en": [
+          "Full EN / AR (RTL) / DE interface & offline PWA shell",
+          "Read-only Intelligent Fault Assistant & EGACI Pilot guide (EU AI Act / GDPR safe)",
+          "Plant Setup Hub (Fiix / ISO 14224 / ISA-95 / Maximo CSV Vorlage)"
+        ],
+        "ar": [
+          "واجهة كاملة بثلاث لغات (العربية RTL / الإنجليزية / الألمانية) وعمل أوفلاين PWA",
+          "مساعد أعطال ذكي ومساعد EGACI Pilot للقراءة فقط بدون أي تحكم مباشر في PLC",
+          "بوابة تهيئة مصانع بقوالب قياسية (Fiix / ISO 14224 / ISA-95 / Maximo)"
+        ],
+        "de": [
+          "Vollständige EN / AR (RTL) / DE Oberfläche & Offline-PWA",
+          "Schreibgeschützter Störungsassistent & EGACI Pilot (EU AI Act / DSGVO-konform)",
+          "Plant Setup Hub mit Industriestandard-Vorlagen (Fiix / ISO 14224 / ISA-95)"
+        ]
+      }
+    },
+    {
+      "id": "reliability-intelligence",
+      "slug": "reliability-intelligence",
+      "url": "https://egaci.tech/reliability-intelligence/",
+      "pathLabel": "egaci.tech/reliability-intelligence",
+      "category": "reliability",
+      "status": "live",
+      "accent": "blue",
+      "version": "RMI",
+      "tags": ["OEE Analytics", "RCA Wizard", "SAFU Alarms", "Fault Pareto", "ETL"],
+      "name": {
+        "en": "Reliability Maintenance Intelligence",
+        "ar": "منصة ذكاء الموثوقية والصيانة (RMI)",
+        "de": "Reliability Maintenance Intelligence (RMI)"
+      },
+      "subtitle": {
+        "en": "Production Reliability, OEE Analytics & Root Cause Intelligence",
+        "ar": "تحليلات الموثوقية وكفاءة المعدات (OEE) والأسباب الجذرية",
+        "de": "Produktionszuverlässigkeit, OEE-Analytik & Ursachenanalyse (RCA)"
+      },
+      "summary": {
+        "en": "Operational reliability platform designed to analyze equipment downtime, track Availability/Performance/Quality OEE metrics, automate shift alarm follow-ups (SAFU), and guide structured Root Cause Analysis.",
+        "ar": "منصة هندسية لتحليل توقفات المعدات وخطوط الإنتاج، متابعة مؤشرات OEE، تنظيم متابعة إنذارات الورديات (SAFU)، وتوجيه فرق الصيانة في إعداد تقارير تحليل الأسباب الجذرية (RCA).",
+        "de": "Industrielle Zuverlässigkeitsplattform zur Analyse von Anlagenstillständen, OEE-Kennzahlen, Schichtalarm-Nachverfolgung (SAFU) und geführter Root-Cause-Analyse (RCA)."
+      },
+      "highlights": {
+        "en": [
+          "Equipment error trends, top-fault & bottleneck Pareto analysis",
+          "OEE tracking aligned with production line schedules",
+          "Guided RCA wizard and automated shift alarm follow-up (SAFU)"
+        ],
+        "ar": [
+          "تحليل اتجاهات الأعطال وتحديد أبرز نقاط الاختناق والتوقف المتكررة",
+          "متابعة كفاءة المعدات الكلية (OEE) المرتبطة بجدول الإنتاج",
+          "معالج منظم لتحليل الأسباب الجذرية (RCA) ومتابعة إنذارات الورديات (SAFU)"
+        ],
+        "de": [
+          "Fehler-Trendanalysen sowie Top-Fault- und Engpass-Auswertungen",
+          "OEE-Verfolgung abgestimmt auf Produktionspläne",
+          "Geführter RCA-Assistent und strukturierte Schichtalarm-Verfolgung (SAFU)"
+        ]
+      }
+    },
+    {
+      "id": "industrial-glossary",
+      "slug": "industrial-glossary",
+      "url": "https://egaci.tech/industrial-glossary/",
+      "pathLabel": "egaci.tech/industrial-glossary",
+      "category": "tooling",
+      "status": "live",
+      "accent": "emerald",
+      "version": "5-Lang",
+      "tags": ["DE / EN / AR / RU / TR", "Smart Industry", "IIoT & OT", "Excel Export"],
+      "name": {
+        "en": "Industrial Glossary",
+        "ar": "القاموس الصناعي متعدد اللغات",
+        "de": "Industrie-Fachwörterbuch"
+      },
+      "subtitle": {
+        "en": "Multilingual Smart-Industry Technical Dictionary Platform",
+        "ar": "منصة مصطلحات الصيانة والأتمتة الصناعية بـ 5 لغات",
+        "de": "Mehrsprachige Smart-Industry-Fachbegriffsplattform (5 Sprachen)"
+      },
+      "summary": {
+        "en": "Multilingual shop-floor technical dictionary built for international maintenance and automation teams across German, English, Arabic, Russian, and Turkish with topic filtering, moderated term submissions, and Excel export.",
+        "ar": "قاموس فني متخصص لفرق الصيانة والأتمتة متعددة الجنسيات يغطي الألمانية والإنجليزية والعربية والروسية والتركية مع بحث فوري وتصفية حسب التخصص الهندسي واعتماد مقترحات المصطلحات وتصدير Excel.",
+        "de": "Mehrsprachiges technisches Wörterbuch für internationale Instandhaltungs- und Automatisierungsteams (DE, EN, AR, RU, TR) mit Themenfiltern, Freigabe-Workflow und Excel-Export."
+      },
+      "highlights": {
+        "en": [
+          "Covers mechanical failures, drives, lubrication, IIoT, automation & safety",
+          "Instant 5-language search, A–Z filtering, and context sentences",
+          "Admin approval workflow and one-click Excel (.xlsx) export"
+        ],
+        "ar": [
+          "يغطي الأعطال الميكانيكية والمحركات والتزييت والـ IIoT والأتمتة والسلامة",
+          "بحث فوري بـ 5 لغات مع تصفية أبجدية وجمل توضيحية من بيئة العمل",
+          "نظام مراجعة واعتماد للمصطلحات الجديدة مع تصدير فوري لملف Excel"
+        ],
+        "de": [
+          "Abdeckung von Mechanik, Antrieben, Schmierung, IIoT, Automatisierung & Sicherheit",
+          "Sofortsuche in 5 Sprachen, A–Z-Filter und praxisnahe Beispielsätze",
+          "Admin-Freigabeprozess und direkter Excel-Export (.xlsx)"
+        ]
+      }
+    }
+  ]
+}
